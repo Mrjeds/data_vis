@@ -1,0 +1,41 @@
+---
+title: "Feasibility Study on the Development of a Data-Driven Niche Streaming Platform Based on Netflix Content Trends"
+output: html_document
+editor_options: 
+  markdown: 
+    wrap: sentence
+---
+
+1.  **Introduction and Rationale**
+
+In response to the continuous growth of digital streaming services, this study explores the feasibility of launching a niche streaming platform based on data insights from the Netflix Titles dataset.
+With the increasing demand for online entertainment, there is an opportunity to develop a platform that focuses on specific genres, audience preferences, or regional content.
+
+The Netflix dataset provides valuable information about movies and television shows, including genre, country of production, release year, rating, and duration.
+By analyzing these data, trends and patterns can be identified to understand market demand and content gaps.
+These insights can guide decisions on what type of streaming service may be successful.
+
+**Global Trends**
+
+• Streaming platforms continue to grow as more users prefer digital content over traditional television.
+• Data analytics is widely used in the entertainment industry to understand viewer preferences and improve content offerings.
+• Niche platforms focusing on specific genres or audiences are becoming more popular.
+
+**Market Opportunity**
+
+• Analysis of genre distribution may reveal high-demand categories such as Drama, Action, or Comedy.
+• Country-based trends may show increasing production from specific regions, creating opportunities for regional-focused platforms.
+• The balance between movies and TV shows can help determine the most profitable content strategy.
+
+**Alignment with Data-Driven Decision Making**
+
+This feasibility study applies data science techniques and multiple data visualizations to evaluate trends in the dataset.
+By interpreting these results, the study aims to determine whether launching a specialized streaming platform is:
+
+-   Marketable
+
+-   Operationally manageable
+
+-   Financially sustainable
+
+The findings will serve as a basis for recommending whether the proposed streaming platform should be developed.
